@@ -13,9 +13,9 @@ export const SITE = {
   tagline: 'Precision cuts. Clean design. Sound that hits.',
   profilePhoto: './assets/kavin-profile.jpg',
   heroLead:
-    'I craft retention-driven reels, kinetic typography explainers, brand logos, campaign posters, company banners, and modern web experiences â€” delivered neat, clean, and ready for clients.',
+    'I craft retention-driven reels, kinetic typography explainers, brand logos, campaign posters, company banners, and modern web experiences — delivered neat, clean, and ready for clients.',
   aboutBio:
-    'I help brands, creators, and businesses stand out with sharp, scroll-stopping visuals â€” from long-form YouTube edits and punchy Instagram Reels to original logos, campaign posters, company banners, thumbnails, and fast, modern websites. Clean pacing, crisp detail, and on-time delivery on every project.',
+    'I help brands, creators, and businesses stand out with sharp, scroll-stopping visuals — from long-form YouTube edits and punchy Instagram Reels to original logos, campaign posters, company banners, thumbnails, and fast, modern websites. Clean pacing, crisp detail, and on-time delivery on every project.',
   softSkills: ['Observation', 'Decision Making', 'Communication', 'Multi-tasking'],
   contact: {
     email: 'kavinselvaraj005@gmail.com',
@@ -32,14 +32,14 @@ export const CATEGORIES = ['All', 'S Cube Groups', 'Reels', 'Brand Stings', 'Dro
 export const PROJECTS = [
   {
     id: 'rbi-explainer-reel',
-    title: 'RBI Rule â€” Studio Explainer Reel',
+    title: 'RBI Rule — Studio Explainer Reel',
     client: 'Short-Form Explainer',
     category: 'Reels',
     tags: ['Reels'],
     year: '2026',
     duration: '00:48',
     aspect: '9:16',
-    resolution: '1080 Ã— 1920',
+    resolution: '1080 × 1920',
     fps: '30 fps',
     videoSrc: './assets/videos/studio-reel.mp4',
     posterSrc: './assets/posters/studio-reel.jpg',
@@ -50,14 +50,14 @@ export const PROJECTS = [
   },
   {
     id: 'mouli-reel-edit',
-    title: 'Mouli â€” Birthday Tribute Reel',
+    title: 'Mouli — Birthday Tribute Reel',
     client: 'Mouli',
     category: 'Reels',
     tags: ['Reels'],
     year: '2026',
     duration: '00:26',
     aspect: '9:16',
-    resolution: '1080 Ã— 1920',
+    resolution: '1080 × 1920',
     fps: '30 fps',
     videoSrc: './assets/videos/mouli-edit.mp4',
     posterSrc: './assets/posters/mouli-edit.jpg',
@@ -75,7 +75,7 @@ export const PROJECTS = [
     year: '2026',
     duration: '00:37',
     aspect: '16:9',
-    resolution: '1080 Ã— 608',
+    resolution: '1080 × 608',
     fps: '30 fps',
     videoSrc: './assets/videos/drive/drive-1127.mp4',
     posterSrc: './assets/posters/drive/drive-1127.jpg',
@@ -93,7 +93,7 @@ export const PROJECTS = [
     year: '2026',
     duration: '01:09',
     aspect: '16:9',
-    resolution: '1080 Ã— 608',
+    resolution: '1080 × 608',
     fps: '30 fps',
     videoSrc: './assets/videos/drive/drive-1128.mp4',
     posterSrc: './assets/posters/drive/drive-1128.jpg',
@@ -104,14 +104,14 @@ export const PROJECTS = [
   },
   {
     id: 'dhiya-makeover-sting',
-    title: 'Dhiya Makeover â€” Brand Logo Reveal',
+    title: 'Dhiya Makeover — Brand Logo Reveal',
     client: 'Dhiya Makeover',
     category: 'Brand Stings',
     tags: ['Brand Stings'],
     year: '2026',
     duration: '00:04',
     aspect: '9:16',
-    resolution: '1080 Ã— 1920',
+    resolution: '1080 × 1920',
     fps: '30 fps',
     videoSrc: './assets/videos/dhiya-makeover-sfx.mp4',
     posterSrc: './assets/posters/dhiya-makeover-sfx.jpg',
@@ -122,20 +122,20 @@ export const PROJECTS = [
   },
   {
     id: 'scube-mens-day',
-    title: "International Men's Day â€” Campaign Reel",
+    title: "International Men's Day — Campaign Reel",
     client: 'S Cube Groups',
     category: 'S Cube Groups',
     tags: ['S Cube Groups', 'Reels'],
     year: '2026',
     duration: '00:30',
     aspect: '9:16',
-    resolution: '1080 Ã— 1920',
+    resolution: '1080 × 1920',
     fps: '30 fps',
     videoSrc: './assets/videos/scube/mens-day.mp4',
     posterSrc: './assets/posters/scube/mens-day.jpg',
     featured: false,
     summary:
-      'Special occasion vertical campaign edit celebrating Menâ€™s Day for S Cube Groups with clean typography and emotional pacing.',
+      'Special occasion vertical campaign edit celebrating Men’s Day for S Cube Groups with clean typography and emotional pacing.',
     deliverables: ['Campaign Edit', 'Brand Graphics', 'Vertical Master'],
   },
   {
@@ -147,13 +147,13 @@ export const PROJECTS = [
     year: '2026',
     duration: '00:57',
     aspect: '9:16',
-    resolution: '1080 Ã— 1920',
+    resolution: '1080 × 1920',
     fps: '30 fps',
     videoSrc: './assets/videos/scube/new-office.mp4',
     posterSrc: './assets/posters/scube/new-office.jpg',
     featured: false,
     summary:
-      'Full vertical walkthrough highlighting S Cube Groupsâ€™ workspace launch with dynamic pacing and crisp transitions.',
+      'Full vertical walkthrough highlighting S Cube Groups’ workspace launch with dynamic pacing and crisp transitions.',
     deliverables: ['Walkthrough Cut', 'Color Polish', 'Vertical Master'],
   },
   {
@@ -165,7 +165,7 @@ export const PROJECTS = [
     year: '2026',
     duration: '00:39',
     aspect: '9:16',
-    resolution: '1080 Ã— 1920',
+    resolution: '1080 × 1920',
     fps: '30 fps',
     videoSrc: './assets/videos/scube/office-top-look.mp4',
     posterSrc: './assets/posters/scube/office-top-look.jpg',
@@ -183,7 +183,7 @@ export const PROJECTS = [
     year: '2026',
     duration: '00:26',
     aspect: '9:16',
-    resolution: '1080 Ã— 1920',
+    resolution: '1080 × 1920',
     fps: '30 fps',
     videoSrc: './assets/videos/scube/drone.mp4',
     posterSrc: './assets/posters/scube/drone.jpg',
@@ -194,14 +194,14 @@ export const PROJECTS = [
   },
   {
     id: 'scube-drone-sort',
-    title: 'Drone Highlights â€” Short Cut',
+    title: 'Drone Highlights — Short Cut',
     client: 'S Cube Groups',
     category: 'Drone & Aerial',
     tags: ['S Cube Groups', 'Drone & Aerial'],
     year: '2026',
     duration: '00:23',
     aspect: '9:16',
-    resolution: '1080 Ã— 1920',
+    resolution: '1080 × 1920',
     fps: '30 fps',
     videoSrc: './assets/videos/scube/drone-sort.mp4',
     posterSrc: './assets/posters/scube/drone-sort.jpg',
@@ -219,7 +219,7 @@ export const PROJECTS = [
     year: '2026',
     duration: '00:25',
     aspect: '9:16',
-    resolution: '1080 Ã— 1920',
+    resolution: '1080 × 1920',
     fps: '30 fps',
     videoSrc: './assets/videos/scube/car.mp4',
     posterSrc: './assets/posters/scube/car.jpg',
@@ -237,7 +237,7 @@ export const PROJECTS = [
     year: '2026',
     duration: '00:26',
     aspect: '9:16',
-    resolution: '1080 Ã— 1920',
+    resolution: '1080 × 1920',
     fps: '30 fps',
     videoSrc: './assets/videos/scube/001.mp4',
     posterSrc: './assets/posters/scube/001.jpg',
@@ -255,7 +255,7 @@ export const PROJECTS = [
     year: '2026',
     duration: '00:14',
     aspect: '16:9',
-    resolution: '1920 Ã— 1080',
+    resolution: '1920 × 1080',
     fps: '30 fps',
     videoSrc: './assets/videos/scube/002.mp4',
     posterSrc: './assets/posters/scube/002.jpg',
@@ -270,21 +270,21 @@ export const INSTAGRAM_REELS = [
   {
     id: 'ig-reel-1',
     code: 'DezC-yRKPHU',
-    title: 'Featured Edit â€” Instagram Reel 01',
+    title: 'Featured Edit — Instagram Reel 01',
     handle: 'Published on Instagram',
     url: 'https://www.instagram.com/reel/DezC-yRKPHU/',
   },
   {
     id: 'ig-reel-2',
     code: 'Df6wX3pqe_C',
-    title: 'Featured Edit â€” Instagram Reel 02',
+    title: 'Featured Edit — Instagram Reel 02',
     handle: 'Published on Instagram',
     url: 'https://www.instagram.com/reel/Df6wX3pqe_C/',
   },
   {
     id: 'ig-reel-3',
     code: 'DewtxcYNBeD',
-    title: 'Featured Edit â€” Instagram Reel 03',
+    title: 'Featured Edit — Instagram Reel 03',
     handle: 'Published on Instagram',
     url: 'https://www.instagram.com/reel/DewtxcYNBeD/',
   },
@@ -299,10 +299,10 @@ export const DESIGN_CATEGORIES = [
 ];
 
 export const DESIGNS = [
-  // --- Hand-Crafted Posters (Without AI) â€” Featured First ---
+  // --- Hand-Crafted Posters (Without AI) — Featured First ---
   {
     id: 'brand-burger',
-    title: 'Super Delicious Burger â€” Ad Poster',
+    title: 'Super Delicious Burger — Ad Poster',
     client: 'Commercial Poster',
     category: 'Brand Posters',
     format: 'Hand-Crafted Ad',
@@ -312,7 +312,7 @@ export const DESIGNS = [
   },
   {
     id: 'brand-lemon',
-    title: 'Lemon Mojito â€” Product Creative',
+    title: 'Lemon Mojito — Product Creative',
     client: 'Commercial Poster',
     category: 'Brand Posters',
     format: 'Hand-Crafted Ad',
@@ -322,7 +322,7 @@ export const DESIGNS = [
   },
   {
     id: 'brand-simple-wash',
-    title: 'Simple Facial Wash â€” Product Ad Poster',
+    title: 'Simple Facial Wash — Product Ad Poster',
     client: 'Commercial Poster',
     category: 'Brand Posters',
     format: 'Hand-Crafted Ad',
@@ -332,7 +332,7 @@ export const DESIGNS = [
   },
   {
     id: 'brand-project-1',
-    title: 'Tech Binders â€” Video & Design Promo',
+    title: 'Tech Binders — Video & Design Promo',
     client: 'Tech Binders',
     category: 'Brand Posters',
     format: 'Hand-Crafted Key Visual',
@@ -341,10 +341,10 @@ export const DESIGNS = [
     square: false,
   },
 
-  // --- Instagram Posters (001â€“008, Hand-Crafted Social Creatives) ---
+  // --- Instagram Posters (001–008, Hand-Crafted Social Creatives) ---
   {
     id: 'insta-004',
-    title: 'Voltage Tester â€” Editorial Product Poster',
+    title: 'Voltage Tester — Editorial Product Poster',
     client: 'S Cube Groups',
     category: 'Instagram Posters',
     format: '4:5 Product Highlight',
@@ -354,7 +354,7 @@ export const DESIGNS = [
   },
   {
     id: 'insta-002',
-    title: 'Professional Plumbing Services â€” Blue Edition',
+    title: 'Professional Plumbing Services — Blue Edition',
     client: 'S Cube Groups',
     category: 'Instagram Posters',
     format: '4:5 Social Post',
@@ -364,7 +364,7 @@ export const DESIGNS = [
   },
   {
     id: 'insta-006',
-    title: 'Professional Plumbing Services â€” Dark Edition',
+    title: 'Professional Plumbing Services — Dark Edition',
     client: 'S Cube Groups',
     category: 'Instagram Posters',
     format: '4:5 Social Post',
@@ -374,7 +374,7 @@ export const DESIGNS = [
   },
   {
     id: 'insta-003',
-    title: 'Since 2012 â€” Brand Heritage Electrical Poster',
+    title: 'Since 2012 — Brand Heritage Electrical Poster',
     client: 'S Cube Groups',
     category: 'Instagram Posters',
     format: '4:5 Social Post',
@@ -394,7 +394,7 @@ export const DESIGNS = [
   },
   {
     id: 'insta-001',
-    title: 'S Cube Groups â€” Services Overview Poster',
+    title: 'S Cube Groups — Services Overview Poster',
     client: 'S Cube Groups',
     category: 'Instagram Posters',
     format: '4:5 Social Post',
@@ -404,7 +404,7 @@ export const DESIGNS = [
   },
   {
     id: 'insta-007',
-    title: "International Men's Day â€” Campaign Creative I",
+    title: "International Men's Day — Campaign Creative I",
     client: 'S Cube Groups',
     category: 'Instagram Posters',
     format: '4:5 Campaign Poster',
@@ -414,7 +414,7 @@ export const DESIGNS = [
   },
   {
     id: 'insta-008',
-    title: "International Men's Day â€” Campaign Creative II",
+    title: "International Men's Day — Campaign Creative II",
     client: 'S Cube Groups',
     category: 'Instagram Posters',
     format: '4:5 Campaign Poster',
@@ -426,7 +426,7 @@ export const DESIGNS = [
   // --- Company Banners & Wide Metallic Wordmark ---
   {
     id: 'brand-tech-binders',
-    title: 'Tech Binders â€” Chrome Wordmark Banner',
+    title: 'Tech Binders — Chrome Wordmark Banner',
     client: 'Tech Binders',
     category: 'Company Banners',
     format: 'Hand-Crafted Banner',
@@ -436,7 +436,7 @@ export const DESIGNS = [
   },
   {
     id: 'banner-01',
-    title: 'S Cube Groups â€” Services Overview Banner',
+    title: 'S Cube Groups — Services Overview Banner',
     client: 'S Cube Groups',
     category: 'Company Banners',
     format: 'Large-Format Print',
@@ -446,7 +446,7 @@ export const DESIGNS = [
   },
   {
     id: 'banner-02',
-    title: 'S Cube Groups â€” Brand Identity Banner v2',
+    title: 'S Cube Groups — Brand Identity Banner v2',
     client: 'S Cube Groups',
     category: 'Company Banners',
     format: 'Wide Corporate Banner',
@@ -456,7 +456,7 @@ export const DESIGNS = [
   },
   {
     id: 'banner-03',
-    title: 'S Cube Groups â€” Diagonal Architecture Banner',
+    title: 'S Cube Groups — Diagonal Architecture Banner',
     client: 'S Cube Groups',
     category: 'Company Banners',
     format: 'Wide Corporate Banner',
@@ -550,7 +550,7 @@ export const DESIGNS = [
   // --- AI-Assisted Brand Concept Posters (Placed Last) ---
   {
     id: 'brand-dhanalakshmi',
-    title: 'Dhanalakshmi Hotel â€” Concept Poster',
+    title: 'Dhanalakshmi Hotel — Concept Poster',
     client: 'Dhanalakshmi Hotel',
     category: 'Brand Posters',
     format: 'AI Concept Poster',
@@ -560,7 +560,7 @@ export const DESIGNS = [
   },
   {
     id: 'brand-dhanapanti',
-    title: 'Dhanapanti Training â€” Concept Poster',
+    title: 'Dhanapanti Training — Concept Poster',
     client: 'Dhanapanti Sports',
     category: 'Brand Posters',
     format: 'AI Concept Poster',
@@ -570,7 +570,7 @@ export const DESIGNS = [
   },
   {
     id: 'brand-kv-software',
-    title: 'KV Softwares â€” Concept Poster',
+    title: 'KV Softwares — Concept Poster',
     client: 'KV Softwares',
     category: 'Brand Posters',
     format: 'AI Concept Poster',
@@ -580,7 +580,7 @@ export const DESIGNS = [
   },
   {
     id: 'brand-nisha',
-    title: 'Nishanthini Medical â€” Concept Poster',
+    title: 'Nishanthini Medical — Concept Poster',
     client: 'Nisha Medical',
     category: 'Brand Posters',
     format: 'AI Concept Poster',
@@ -590,7 +590,7 @@ export const DESIGNS = [
   },
   {
     id: 'brand-riya',
-    title: 'Riya Naturopathy â€” Concept Poster',
+    title: 'Riya Naturopathy — Concept Poster',
     client: 'Riya Naturopathy',
     category: 'Brand Posters',
     format: 'AI Concept Poster',
@@ -600,7 +600,7 @@ export const DESIGNS = [
   },
   {
     id: 'brand-selvaraj',
-    title: 'Selvaraj Dress Store â€” Concept Poster',
+    title: 'Selvaraj Dress Store — Concept Poster',
     client: 'Selvaraj Dress Shop',
     category: 'Brand Posters',
     format: 'AI Concept Poster',
@@ -610,7 +610,7 @@ export const DESIGNS = [
   },
   {
     id: 'brand-tech-binder',
-    title: 'Tech Binders â€” Services Concept Poster',
+    title: 'Tech Binders — Services Concept Poster',
     client: 'Tech Binders',
     category: 'Brand Posters',
     format: 'AI Concept Poster',
@@ -720,7 +720,7 @@ export const SERVICES = [
     index: '01',
     title: 'Long & Short-Form Video Editing',
     description:
-      'From punchy Instagram Reels and YouTube Shorts to full-length YouTube videos, walkthroughs, and aerial drone edits â€” paced cleanly with sharp cuts, captions, color polish, and synced audio.',
+      'From punchy Instagram Reels and YouTube Shorts to full-length YouTube videos, walkthroughs, and aerial drone edits — paced cleanly with sharp cuts, captions, color polish, and synced audio.',
     specs: ['Short-Form Reels', 'Long-Form YouTube', 'Drone & SFX Mix'],
   },
   {
