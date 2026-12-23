@@ -8,77 +8,77 @@ const DECK_ITEMS = [
     id: 'deck-rbi',
     type: 'video',
     stepIndex: 0,
-    label: '01 · INGEST & CUT',
-    title: 'RBI Rule — Studio Explainer',
-    meta: '9:16 · Video Edit',
-    src: '/assets/videos/studio-reel.mp4',
-    poster: '/assets/posters/studio-reel.jpg',
+    label: '01 Â· INGEST & CUT',
+    title: 'RBI Rule â€” Studio Explainer',
+    meta: '9:16 Â· Video Edit',
+    src: './assets/videos/studio-reel.mp4',
+    poster: './assets/posters/studio-reel.jpg',
   },
   {
     id: 'deck-burger',
     type: 'image',
     stepIndex: 1,
-    label: '02 · DESIGN & COMPOSITE',
+    label: '02 Â· DESIGN & COMPOSITE',
     title: 'Super Delicious Burger',
     meta: 'Hand-Crafted Poster',
-    src: '/assets/posters/brand/burger.jpg',
+    src: './assets/posters/brand/burger.jpg',
   },
   {
     id: 'deck-dhiya',
     type: 'video',
     stepIndex: 1,
-    label: '02 · MOTION & REVEAL',
-    title: 'Dhiya Makeover — Logo Sting',
-    meta: '9:16 · Logo Animation',
-    src: '/assets/videos/dhiya-makeover-sfx.mp4',
-    poster: '/assets/posters/dhiya-makeover-sfx.jpg',
+    label: '02 Â· MOTION & REVEAL',
+    title: 'Dhiya Makeover â€” Logo Sting',
+    meta: '9:16 Â· Logo Animation',
+    src: './assets/videos/dhiya-makeover-sfx.mp4',
+    poster: './assets/posters/dhiya-makeover-sfx.jpg',
   },
   {
     id: 'deck-lemon',
     type: 'image',
     stepIndex: 2,
-    label: '03 · COLOR & GRADE',
+    label: '03 Â· COLOR & GRADE',
     title: 'Lemon Mojito Creative',
     meta: 'Hand-Crafted Poster',
-    src: '/assets/posters/brand/lemon.jpg',
+    src: './assets/posters/brand/lemon.jpg',
   },
   {
     id: 'deck-temple',
     type: 'video',
     stepIndex: 2,
-    label: '03 · AERIAL GRADE',
+    label: '03 Â· AERIAL GRADE',
     title: 'Temple Aerial Drone Film',
-    meta: '16:9 · Drone Edit',
-    src: '/assets/videos/drive/drive-1127.mp4',
-    poster: '/assets/posters/drive/drive-1127.jpg',
+    meta: '16:9 Â· Drone Edit',
+    src: './assets/videos/drive/drive-1127.mp4',
+    poster: './assets/posters/drive/drive-1127.jpg',
   },
   {
     id: 'deck-simple',
     type: 'image',
     stepIndex: 3,
-    label: '04 · BRAND POLISH',
+    label: '04 Â· BRAND POLISH',
     title: 'Simple Facial Wash Ad',
     meta: 'Hand-Crafted Poster',
-    src: '/assets/posters/brand/untitled-1.jpg',
+    src: './assets/posters/brand/untitled-1.jpg',
   },
   {
     id: 'deck-mouli',
     type: 'video',
     stepIndex: 3,
-    label: '04 · SFX & MASTER',
-    title: 'Mouli — Birthday Tribute',
-    meta: '9:16 · Montage Reel',
-    src: '/assets/videos/mouli-edit.mp4',
-    poster: '/assets/posters/mouli-edit.jpg',
+    label: '04 Â· SFX & MASTER',
+    title: 'Mouli â€” Birthday Tribute',
+    meta: '9:16 Â· Montage Reel',
+    src: './assets/videos/mouli-edit.mp4',
+    poster: './assets/posters/mouli-edit.jpg',
   },
   {
     id: 'deck-tb-logo',
     type: 'image',
     stepIndex: 3,
-    label: '04 · IDENTITY LOCK',
+    label: '04 Â· IDENTITY LOCK',
     title: 'Tech Binders 3D Mark',
     meta: 'Brand Logo Design',
-    src: '/assets/logos/tech-binders.jpg',
+    src: './assets/logos/tech-binders.jpg',
   },
 ];
 
@@ -220,7 +220,7 @@ export default function WorkflowTimeline() {
         <Reveal delay={140} className="cf-info-bar">
           <div className="cf-info-copy" key={currentStep.step}>
             <div className="nle-detail-step">
-              STAGE {currentStep.step} · {currentStep.code}
+              STAGE {currentStep.step} Â· {currentStep.code}
             </div>
             <div className="nle-detail-title">{currentStep.title}</div>
             <p className="nle-detail-desc">{currentStep.description}</p>
@@ -238,7 +238,7 @@ export default function WorkflowTimeline() {
                   if (target >= 0) goTo(target);
                 }}
               >
-                {step.step} · {step.code}
+                {step.step} Â· {step.code}
               </button>
             ))}
           </div>
